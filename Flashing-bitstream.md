@@ -43,6 +43,8 @@ After successful, disconnect the module from your PC.
 | n/a            | SPI cable pin 8 | not used                             |
 | CN3 pin 1 or 3 | 5V              | 5V power from module to board        |
 
+<img src="https://github.com/yeokm1/graphics-gremlin-hdmi/assets/1570592/6e3716b6-69b8-40dc-9cfa-a772c31b0e03" height="300">
+
 After connecting, you may connect the module to your PC.
 
 <img src="https://github.com/yeokm1/graphics-gremlin-hdmi/assets/1570592/b9dc1c40-ff33-4767-936a-eb7491e7f750" height="250">
