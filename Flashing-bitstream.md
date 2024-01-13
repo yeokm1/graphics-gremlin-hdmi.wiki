@@ -7,7 +7,7 @@ This page goes through the steps to flash the FPGA bitstream to the board. These
 4. Optional: Separate 5V 2.54mm jumper wires for power only
 
 # Steps
-1. Install the Windows build of the [OSS CAD Suite](https://github.com/YosysHQ/oss-cad-suite-build/releases)
+1. Install the Windows build of the [OSS CAD Suite](https://github.com/YosysHQ/oss-cad-suite-build/releases).
 2. Install the [FTDI driver](https://ftdichip.com/drivers/).
 3. Change the driver to libusbK [(original instruction source)](https://learn.adafruit.com/adafruit-ft232h-breakout/windows-setup).
 * Download [Zadig tool](https://zadig.akeo.ie/)
@@ -45,9 +45,9 @@ After successful, disconnect the module from your PC.
 
 After connecting, you may connect the module to your PC.
 
-<img src="https://github.com/yeokm1/graphics-gremlin-hdmi/assets/1570592/b9dc1c40-ff33-4767-936a-eb7491e7f750" height="350">
-<img src="https://github.com/yeokm1/graphics-gremlin-hdmi/assets/1570592/082189ce-41f7-4254-b77c-42d9f0960665" height="350">
-<img src="https://github.com/yeokm1/graphics-gremlin-hdmi/assets/1570592/86fb7fe5-ea70-428b-8c1c-dd293d4c5906" height="350">
+<img src="https://github.com/yeokm1/graphics-gremlin-hdmi/assets/1570592/b9dc1c40-ff33-4767-936a-eb7491e7f750" height="300">
+<img src="https://github.com/yeokm1/graphics-gremlin-hdmi/assets/1570592/082189ce-41f7-4254-b77c-42d9f0960665" height="300">
+<img src="https://github.com/yeokm1/graphics-gremlin-hdmi/assets/1570592/86fb7fe5-ea70-428b-8c1c-dd293d4c5906" height="300">
 
 Observe that yellow LEDs D1 and D2 turns on indicating that 5V external source and 3.3V internal LDO are working. Green LED D3 turns on indicating that TFP410 IC is active with no external HDMI monitor connected.
 
