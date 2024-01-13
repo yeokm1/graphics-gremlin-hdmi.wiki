@@ -96,7 +96,7 @@ Turn Switch 2 closed to enable thin font.
 
 ### Composite
 
-Connect a Composite cable from the board to a monitor. The CGA 60Hz modes should show the same result. CGA 70Hz mode will not display anything.
+Connect a Composite cable from the board to a monitor. The CGA 60Hz modes should show the same result as overscan only works for HDMI. CGA 70Hz mode will not display anything.
 
 | 1      | 2    | 3      | 4      | Function                                       |
 |--------|------|--------|--------|------------------------------------------------|
