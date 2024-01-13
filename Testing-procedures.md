@@ -1,5 +1,3 @@
-Still a work in progress
-
 This page runs through the tests I conduct on a newly assembled and flash board to verify all functions are working. Testing is manually done as this is a likely low-quantity device with no need for elaborate automated testing.
 
 Testing is conducted in 2 phases
