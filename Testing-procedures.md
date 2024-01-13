@@ -25,6 +25,8 @@ Place the switches in this mode then power cycle/on the board
 |------|------|------|------|----------------|
 | open | open | open | open | MDA 70Hz green |
 
+MDA mode only outputs to HDMI and VGA, composite is not available.
+
 ### HDMI
 Connecting a screen to the HDMI port, you should see something like the following with some characters blinking:
 <img src="https://github.com/yeokm1/graphics-gremlin-hdmi/assets/1570592/7249e757-3ee7-47f9-8586-14b11758fb45" width="400">
@@ -36,10 +38,42 @@ Connecting a screen to the HDMI port, you should see something like the followin
 | closed | open   | White      |
 | closed | closed | Red        |
 
-Now cycle through the 4 colours to verify that they display similar to what is shown below. The characters shown need not match exactly.
+Now cycle through the 4 colours on-the-fly to verify that they display similar to what is shown below. The characters shown need not match exactly.
 
 <img src="https://github.com/yeokm1/graphics-gremlin-hdmi/assets/1570592/bf29f631-c2dc-481e-ac4a-5a1382fd86d5" width="400">
 
 ### VGA
+Connect to a VGA monitor and you should see the following.
+
+<img src="https://github.com/yeokm1/graphics-gremlin-hdmi/assets/1570592/31a16bc2-b12e-4720-9896-0a4400139eb3" width="400">
+
+Only orange colour is available and switches 1 and 2 have no effect.
+
+## CGA 70Hz mode
+Place the switches in this mode then power cycle/on the board. 
+
+| 1    | 2    | 3    | 4      | Function                         |
+|------|------|------|--------|----------------------------------|
+| open | open | open | closed | CGA 70Hz, VGA mode, normal font  |
+
+HDMI is always active on all modes. 
+
+### HDMI
+Connecting a screen to the HDMI port, you should see something like the following with some characters blinking:
+<img src="https://github.com/yeokm1/graphics-gremlin-hdmi/assets/1570592/13c89a63-322a-43e4-946c-4ba998559829" width="400">
+
+<img src="https://github.com/yeokm1/graphics-gremlin-hdmi/assets/1570592/104e97df-1e08-49be-b89a-b7db8537313d" width="400">
+
+On some monitors, you can show the specifications of the displayed signal. Verify it is 640x400x71Hz
+
+### VGA
+
+| 1    | 2    | 3    | 4      | Function                         |
+|------|------|------|--------|----------------------------------|
+| open | open | open | closed | CGA 70Hz, VGA mode, normal font  |
+
+
+### Composite
+
 
 WIP...
