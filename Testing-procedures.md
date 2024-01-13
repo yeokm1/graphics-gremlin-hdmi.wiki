@@ -72,21 +72,38 @@ On some monitors, you can show the specifications of the displayed signal.
 
 <img src="https://github.com/yeokm1/graphics-gremlin-hdmi/assets/1570592/dec09042-499a-4936-a313-9ba346f6b350" width="800">
 
-Above shows what to expect in the 3 CGA modes under normal font. For overscan, black bars should appear on the right and bottom. I'm using by Dell P1917S as it can display what is the specification of the received signal.
+Above shows what to expect in the 3 CGA modes under normal font. I'm using by Dell P1917S as it can display what is the specification of the received signal.
 
-To test thin font, change switch 2 to closed.
+1. CGA 70Hz: 640 x 400 x 71Hz
+2. CGA 60Hz: 640 x 400 x 60Hz
+3. CGA 60Hz overscan: 704 x 416 x 60Hz with black bars on the right and bottom. 
 
+To test thin font, change switch 2 to closed with no changes to resolution and refresh rate.
 
+<img src="https://github.com/yeokm1/graphics-gremlin-hdmi/assets/1570592/4518ed64-6c57-46e1-b65c-f5b43fa76a23" width="800">
 
+The fonts now appear thinner.
 
 ### VGA
 
-| 1    | 2    | 3    | 4      | Function                         |
-|------|------|------|--------|----------------------------------|
-| open | open | open | closed | CGA 70Hz, VGA mode, normal font  |
+Maintaining the same switch settings as above, connect the VGA cable to a monitor. All the VGA output should look similar. Your monitor may align the display area to either the centre or top left.
 
+<img src="https://github.com/yeokm1/graphics-gremlin-hdmi/assets/1570592/9b47f3a0-4dc0-48b0-80d3-fe63ec28e12a" width="400">
+
+Thick font.
+
+<img src="https://github.com/yeokm1/graphics-gremlin-hdmi/assets/1570592/0741732b-cc12-413c-a7f6-85dd9aa4980a" width="400">
+
+Thin font
 
 ### Composite
 
+Connect a Composite cable from the board to a monitor. The CGA 60Hz modes should show the same result. CGA 70Hz mode will not display anything.
+
+| 1      | 2    | 3      | 4      | Function                                       |
+|--------|------|--------|--------|------------------------------------------------|
+| closed | open | open   | closed | CGA 70Hz, invalid composite mode, normal font  |
+| closed | open | closed | open   | CGA 60Hz, composite mode, normal font          |
+| closed | open | closed | closed | CGA 60Hz overscan, composite mode, normal font |
 
 WIP...
