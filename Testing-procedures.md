@@ -3,7 +3,7 @@ This page runs through the tests I conduct on a newly assembled and flash board 
 Testing is conducted in 2 phases
 
 1. Standalone with test pattern
-2. Connected inside a PC with ISA
+2. Connected inside a PC to an ISA motherboard
 
 Power from programmer module or 5V power source to pin headers. 
 
@@ -112,7 +112,7 @@ Thick font
 
 Turn Switch 2 closed to enable thin font. Thin font is indistinguishable from thick font in composite.
 
-# Connected inside a PC with ISA
+# Connected inside a PC to an ISA motherboard
 
 For a truly complete test, the board should be placed into a vintage PC with an ISA slot. The existing graphics card need to be removed to avoid confusing the BIOS.
 
