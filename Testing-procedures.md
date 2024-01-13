@@ -94,7 +94,7 @@ Thick font.
 
 <img src="https://github.com/yeokm1/graphics-gremlin-hdmi/assets/1570592/0741732b-cc12-413c-a7f6-85dd9aa4980a" width="400">
 
-Thin font
+Turn Switch 2 closed to enable thin font.
 
 ### Composite
 
@@ -106,4 +106,30 @@ Connect a Composite cable from the board to a monitor. The CGA 60Hz modes should
 | closed | open | closed | open   | CGA 60Hz, composite mode, normal font          |
 | closed | open | closed | closed | CGA 60Hz overscan, composite mode, normal font |
 
-WIP...
+<img src="https://github.com/yeokm1/graphics-gremlin-hdmi/assets/1570592/e2950d91-3bf7-44e5-8481-a10012fb0e5a" width="400">
+
+Thick font
+
+<img src="https://github.com/yeokm1/graphics-gremlin-hdmi/assets/1570592/53283c37-e9d8-4070-b5a2-32e8513559af" width="400">
+
+Turn Switch 2 closed to enable thin font. Thin font is indistinguishable from thick font in composite.
+
+# Connected inside a PC with ISA
+
+For a truly complete test, the board should be placed into a vintage PC with an ISA slot. The existing graphics card need to be removed to avoid confusing the BIOS.
+
+Then repeat the above tests again.
+
+## MDA mode
+
+Your system BIOS may need to be adjusted to display in Monochrome mode.
+
+<img src="https://github.com/yeokm1/graphics-gremlin-hdmi/assets/1570592/771d48d2-7ba1-474b-9c83-f1271b086601" width="800">
+
+In this photo, the card is placed onto a 486 motherboard. The 4 different colours are cycled through.
+
+## CGA mode
+
+<img src="https://github.com/yeokm1/graphics-gremlin-hdmi/assets/1570592/ce08559a-7d22-4f41-92d3-7e8803d87d52" width="800">
+
+Here the card is in my IBM 5155. The software [CGA Compatibility Tester](https://github.com/MobyGamer/CGACompatibilityTester) can be used to verify the card function such as colour palatte. Do not expect all tests to pass as the implementation is not entirely perfect.
