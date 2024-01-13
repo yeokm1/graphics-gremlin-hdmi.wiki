@@ -45,9 +45,9 @@ After successful, disconnect the module from your PC.
 
 After connecting, you may connect the module to your PC.
 
-<img src="https://github.com/yeokm1/graphics-gremlin-hdmi/assets/1570592/b9dc1c40-ff33-4767-936a-eb7491e7f750" height="300">
-<img src="https://github.com/yeokm1/graphics-gremlin-hdmi/assets/1570592/082189ce-41f7-4254-b77c-42d9f0960665" height="300">
-<img src="https://github.com/yeokm1/graphics-gremlin-hdmi/assets/1570592/86fb7fe5-ea70-428b-8c1c-dd293d4c5906" height="300">
+<img src="https://github.com/yeokm1/graphics-gremlin-hdmi/assets/1570592/b9dc1c40-ff33-4767-936a-eb7491e7f750" height="250">
+<img src="https://github.com/yeokm1/graphics-gremlin-hdmi/assets/1570592/082189ce-41f7-4254-b77c-42d9f0960665" height="250">
+<img src="https://github.com/yeokm1/graphics-gremlin-hdmi/assets/1570592/86fb7fe5-ea70-428b-8c1c-dd293d4c5906" height="250">
 
 Observe that yellow LEDs D1 and D2 turns on indicating that 5V external source and 3.3V internal LDO are working. Green LED D3 turns on indicating that TFP410 IC is active with no external HDMI monitor connected.
 
