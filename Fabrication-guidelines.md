@@ -3,6 +3,7 @@
 These are the recommended steps to fabricate the board with your own
 
 1. Get the latest revision of the fab files https://github.com/yeokm1/graphics-gremlin-hdmi/tree/main/fab
+* v2.4 Gerbers and BOM is currently being fabricated. You can follow in this [PR](https://github.com/yeokm1/graphics-gremlin-hdmi/pull/3) and [v2.4](https://github.com/yeokm1/graphics-gremlin-hdmi/tree/v2.4) branch.
 2. All the gerber files for PCB fabrication are inside the Zip file `gg-hdmi-rev-X.X-gerbers-drill.zip`
 3. These are some settings to use for fabrication:
 
