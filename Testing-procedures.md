@@ -124,10 +124,12 @@ Your system BIOS may need to be adjusted to display in Monochrome mode.
 
 <img src="https://github.com/yeokm1/graphics-gremlin-hdmi/assets/1570592/771d48d2-7ba1-474b-9c83-f1271b086601" width="800">
 
-In this photo, the card is placed onto a 486 motherboard. The 4 different colours are cycled through.
+In this photo, the card is placed onto a 486 motherboard. The 4 different colours are cycled through in HDMI.
+
+VGA will be displayed as amber.
 
 ## CGA mode
 
 <img src="https://github.com/yeokm1/graphics-gremlin-hdmi/assets/1570592/ce08559a-7d22-4f41-92d3-7e8803d87d52" width="800">
 
-Here the card is in my IBM 5155. The software [CGA Compatibility Tester](https://github.com/MobyGamer/CGACompatibilityTester) can be used to verify the card function such as colour palatte. Do not expect all tests to pass as the implementation is not entirely perfect.
+Here the card is in my IBM 5155. The software [CGA Compatibility Tester](https://github.com/MobyGamer/CGACompatibilityTester) can be used to verify the card function such as colour palette. Do not expect all tests to pass as the implementation is not entirely perfect.
