@@ -41,7 +41,7 @@ After successful, disconnect the module from your PC.
 | CN2 pin 2      | SPI cable pin 6 | GND                                  |
 | CN2 pin 10     | SPI cable pin 7 | COPI (controller out, peripheral in) |
 | n/a            | SPI cable pin 8 | not used                             |
-| CN3 pin 1 or 3 | 5V              | 5V power from module to board        |
+| CN3 pin 1 or 3 | 5V on board     | 5V power from module to board        |
 
 <img src="https://github.com/yeokm1/graphics-gremlin-hdmi/assets/1570592/6e3716b6-69b8-40dc-9cfa-a772c31b0e03" height="300">
 
