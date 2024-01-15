@@ -58,7 +58,7 @@ Place the switches in your desired mode then power cycle or reset the board.
 | open | open | closed | open   | CGA 60Hz, VGA mode, normal font          |
 | open | open | closed | closed | CGA 60Hz overscan, VGA mode, normal font |
 
-HDMI is always active on all modes.  VGA and Composite is determined by the status of Switch 
+HDMI is always active on all modes.  VGA and Composite is determined by the status of Switch 1.
 
 ### HDMI
 
