@@ -49,7 +49,7 @@ Connect to a VGA monitor and you should see the following.
 Only orange colour is available and switches 1 and 2 have no effect.
 
 ## CGA modes
-The test procedures for the 3 CGA modes are very similar hence I shall combine them all section and only mention the differences.
+The test procedures for the 3 CGA modes are very similar hence I shall combine them all in this section and only mention the differences.
 Place the switches in your desired mode then power cycle or reset the board. 
 
 | 1    | 2    | 3      | 4      | Function                                 |
