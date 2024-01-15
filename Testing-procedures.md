@@ -70,7 +70,7 @@ On some monitors, you can show the specifications of the displayed signal.
 
 <img src="https://github.com/yeokm1/graphics-gremlin-hdmi/assets/1570592/dec09042-499a-4936-a313-9ba346f6b350" width="800">
 
-Above shows what to expect in the 3 CGA modes under normal font. I'm using by Dell P1917S as it can display what is the specification of the received signal.
+Above shows what to expect in the 3 CGA modes under normal font. I'm using by Dell P1917S and it can display the specification of the received signal.
 
 1. CGA 70Hz: 640 x 400 x 71Hz
 2. CGA 60Hz: 640 x 400 x 60Hz
