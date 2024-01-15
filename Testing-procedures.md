@@ -5,7 +5,7 @@ Testing is conducted in 2 phases
 1. Standalone with test pattern
 2. Connected inside a PC to an ISA motherboard
 
-Power from programmer module or 5V power source to pin headers. 
+Power is supplied from programmer module or 5V power source to pin headers. 
 
 # Standalone with test pattern
 I used a USB breakout board to power the board with 5V although you can power it up from the programmer module as well.
