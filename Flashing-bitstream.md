@@ -51,6 +51,13 @@ After connecting, you may connect the module to your PC.
 <img src="https://github.com/yeokm1/graphics-gremlin-hdmi/assets/1570592/082189ce-41f7-4254-b77c-42d9f0960665" height="250">
 <img src="https://github.com/yeokm1/graphics-gremlin-hdmi/assets/1570592/86fb7fe5-ea70-428b-8c1c-dd293d4c5906" height="250">
 
+Connections on programmer module
+
+<img src="https://github.com/yeokm1/graphics-gremlin-hdmi/assets/1570592/0bcb40af-44a9-4f5c-b625-19359c7a5363" height="250">
+<img src="https://github.com/yeokm1/graphics-gremlin-hdmi/assets/1570592/f918e19a-74dd-43d7-aac6-c16b0468b0a4" height="250">
+
+Connections on card
+
 Observe that yellow LEDs D1 and D2 turns on indicating that 5V external source and 3.3V internal LDO are working. Green LED D3 turns on indicating that TFP410 IC is active with no external HDMI monitor connected.
 
 5. Run the programming tool. You should see something like the following:
