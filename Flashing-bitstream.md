@@ -11,7 +11,7 @@ This page goes through the steps to flash the FPGA bitstream to the board. These
 2. Install the [FTDI driver](https://ftdichip.com/drivers/).
 3. Change the driver to libusbK [(original instruction source)](https://learn.adafruit.com/adafruit-ft232h-breakout/windows-setup).
 * Download [Zadig tool](https://zadig.akeo.ie/)
-* Connect the FTDI module to your PG
+* Connect the FTDI module to your PC
 * Launch the Zadig tool
 * List all devices
 * Change the dropdown menu to FT2232H MiniModule (Interface 0)
