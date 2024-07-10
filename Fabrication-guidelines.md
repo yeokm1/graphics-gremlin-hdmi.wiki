@@ -16,6 +16,8 @@ These are the recommended steps to fabricate the board with your own
 
 4. For assembly, you can either assemble it yourself or outsource it to your fabricator. I have used the service from PCBWay and they did it reasonably well. Just submit the BOM to them `gg-hdmi-rev-X.X-bom.csv`. Should automated assembly be required, the component position file `gg-hdmi-rev-X.X-top-pos.csv` is also available. For pin headers, it is not strictly required to follow the ones provided in the BOM, feel free to use any breakaway pin headers you have.
 
+For 512K SRAM component `U7`, the existing part `ISSI IS61WV5128BLL-10KLI` is now end of life. An alternative part `Infineon CY7C1049GN30-10VXI` may be considered although this has not been validated by me at this time.
+
 # Notes from the original Graphics Gremlin readme
 
 The circuit board is a 2-layer board, 4.19 x 3.74 inches (106 x 95mm). No special edge connector bevel is required, but you may want to specify at least ENIG plating. If you are rich then you could spend the extra money and get hard gold plated edge fingers. Order the boards with a fancy soldermask color so you can show off, or stick with a plain green to blend in.
