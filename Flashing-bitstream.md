@@ -63,9 +63,9 @@ Observe that yellow LEDs D1 and D2 turns on indicating that 5V external source a
 5. Run the programming tool. You should see something like the following:
 
 ```powershell
-cd verilog
+cd verilog\release
 # This command may take about 90 to 120 seconds to complete
-iceprog -p isavideo.binm
+iceprog -p isavideo-20240505-nosnow.binm
 
 PS [your-directory]\graphics-gremlin-hdmi\verilog> iceprog -p .\isavideo-20240505-nosnow.binm
 
