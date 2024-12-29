@@ -75,8 +75,6 @@ cd verilog\release
 # This command may take about 90 to 120 seconds to complete
 iceprog -p isavideo-20240505-nosnow.binm
 
-PS [your-directory]\graphics-gremlin-hdmi\verilog> iceprog -p .\isavideo-20240505-nosnow.binm
-
 init..
 cdone: high
 reset..
