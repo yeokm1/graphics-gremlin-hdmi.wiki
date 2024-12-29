@@ -60,7 +60,12 @@ Connections on card
 
 Observe that yellow LEDs D1 and D2 turns on indicating that 5V external source and 3.3V internal LDO are working. Green LED D3 turns on indicating that TFP410 IC is active with no external HDMI monitor connected.
 
-5. Run the programming tool. You should see something like the following:
+5. Run the programming tool with the appropriate bitstream: 
+
+* [isavideo-20240505-nosnow.binm](https://github.com/yeokm1/graphics-gremlin-hdmi/blob/main/verilog/release/isavideo-20240505-nosnow.binm) - Recommended for most users
+* [isavideo-20241229-withsnow.binm](https://github.com/yeokm1/graphics-gremlin-hdmi/blob/main/verilog/release/isavideo-20241229-withsnow.binm) - Only if you encounter display artifacts associated with overclocked systems. Will have CGA snow as per original CGA cards.
+
+You should see something like the following:
 
 ```powershell
 cd verilog\release
