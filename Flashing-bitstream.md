@@ -68,6 +68,9 @@ Observe that yellow LEDs D1 and D2 turns on indicating that 5V external source a
 You should see something like the following:
 
 ```powershell
+# You may need to run the environment script to configure necessary environment variables
+C:\oss-cad-suite\environment.bat
+
 cd verilog\release
 # This command may take about 90 to 120 seconds to complete
 iceprog -p isavideo-20240505-nosnow.binm
