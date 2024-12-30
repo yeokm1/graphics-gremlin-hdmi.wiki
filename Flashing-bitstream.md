@@ -24,7 +24,7 @@ After replacing the driver, on the next launch, you should see the following:
 <img src="https://github.com/yeokm1/graphics-gremlin-hdmi/assets/1570592/fc9aa89e-8564-4000-852c-6ed37fe6fe810" width="400">
 <img src="https://github.com/yeokm1/graphics-gremlin-hdmi/assets/1570592/6b95752d-294b-4760-8e00-080072fc3d53" width="400">
 
-After successful, disconnect the module from your PC.
+After successfully switching the driver, disconnect the module from your PC.
 
 4. Connect the pin headers from the MINI MODULE to the board using jumper wires.
 
